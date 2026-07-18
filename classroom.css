@@ -1,0 +1,260 @@
+/* ===========================
+      CLASSROOM PAGE
+=========================== */
+
+body.classroom-page{
+    margin:0;
+    overflow-x:hidden;
+    overflow-y:auto;
+    background:#08111f;
+    color:#fff;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+      BACKGROUND
+=========================== */
+
+.classroom-bg{
+    position:fixed;
+    inset:0;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.55)),
+    url("../images/classroom-bg.jpg") center/cover no-repeat;
+    z-index:-10;
+}
+
+/* ===========================
+      SUNLIGHT
+=========================== */
+
+.sunlight{
+    position:absolute;
+    right:0;
+    top:0;
+    width:40%;
+    height:100%;
+    background:linear-gradient(to left,
+    rgba(255,255,255,.25),
+    transparent);
+    filter:blur(20px);
+    animation:sunMove 8s ease-in-out infinite;
+}
+
+/* ===========================
+      DUST
+=========================== */
+
+.dust{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-image:radial-gradient(white 1px,transparent 1px);
+    background-size:80px 80px;
+    opacity:.25;
+    animation:dustMove 18s linear infinite;
+}
+
+/* ===========================
+      SCENES
+=========================== */
+
+section{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+}
+
+/* ===========================
+      TITLES
+=========================== */
+
+.scene-year{
+    font-size:90px;
+    color:#ffffff;
+    letter-spacing:8px;
+}
+
+.scene-title{
+    font-family:'Great Vibes',cursive;
+    font-size:90px;
+    color:#ffd6ec;
+    margin-top:10px;
+}
+
+.scene-sub{
+    margin-top:20px;
+    max-width:700px;
+    font-size:22px;
+    color:#eee;
+}
+
+/* ===========================
+      CHARACTERS
+=========================== */
+
+.girl-character img,
+.boy-character img{
+    width:270px;
+    filter:drop-shadow(0 0 30px rgba(255,255,255,.35));
+    transition:.5s;
+}
+
+.girl-character img:hover,
+.boy-character img:hover{
+    transform:scale(1.05);
+}
+
+/* ===========================
+      EYE CONTACT
+=========================== */
+
+.eye-contact{
+    display:flex;
+    gap:80px;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.eye-contact img{
+    width:240px;
+}
+
+/* ===========================
+      HEART
+=========================== */
+
+.love-heart{
+    font-size:70px;
+    margin:40px 0;
+    animation:heartbeat 1.5s infinite;
+}
+
+/* ===========================
+      TEXT
+=========================== */
+
+.scene-text h2{
+    font-size:50px;
+    margin:30px 0;
+    font-weight:600;
+}
+
+/* ===========================
+      QUOTE
+=========================== */
+
+.movieQuote{
+    padding:120px 30px;
+}
+
+.movieQuote p{
+    max-width:900px;
+    font-size:36px;
+    line-height:1.8;
+    font-style:italic;
+    color:#ffe4f2;
+}
+
+/* ===========================
+      CHAPTER END
+=========================== */
+
+.chapterEnd h1{
+    font-family:'Great Vibes',cursive;
+    font-size:90px;
+    color:#fff;
+}
+
+.chapterEnd h2{
+    font-size:55px;
+    color:#ffd6ec;
+}
+
+.chapterEnd p{
+    font-size:22px;
+    margin:25px 0;
+}
+
+/* ===========================
+      BUTTON
+=========================== */
+
+#continueStory{
+    padding:18px 45px;
+    border:none;
+    border-radius:40px;
+    background:linear-gradient(135deg,#7dd3fc,#f9a8d4);
+    color:#111;
+    font-size:20px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.4s;
+}
+
+#continueStory:hover{
+    transform:translateY(-6px) scale(1.05);
+    box-shadow:0 0 30px rgba(255,255,255,.5);
+}
+
+/* ===========================
+      ANIMATIONS
+=========================== */
+
+@keyframes heartbeat{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.2);}
+}
+
+@keyframes sunMove{
+    0%,100%{transform:translateX(0);}
+    50%{transform:translateX(-40px);}
+}
+
+@keyframes dustMove{
+    from{transform:translateY(0);}
+    to{transform:translateY(200px);}
+}
+
+/* ===========================
+      MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.scene-year{
+font-size:55px;
+}
+
+.scene-title{
+font-size:60px;
+}
+
+.scene-text h2{
+font-size:32px;
+}
+
+.movieQuote p{
+font-size:24px;
+}
+
+.chapterEnd h1{
+font-size:60px;
+}
+
+.chapterEnd h2{
+font-size:35px;
+}
+
+.girl-character img,
+.boy-character img,
+.eye-contact img{
+width:180px;
+}
+
+      }
