@@ -1,0 +1,352 @@
+/* ===========================
+   GOOGLE FONT SETTINGS
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    overflow:hidden;
+    background:#000;
+    color:white;
+
+}
+
+/* ===========================
+        LOADER
+=========================== */
+
+#loader{
+
+    position:fixed;
+    width:100%;
+    height:100vh;
+    background:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    z-index:99999;
+
+}
+
+.loader-heart{
+
+    font-size:70px;
+
+}
+
+.loading-text{
+
+    margin-top:20px;
+    letter-spacing:4px;
+    color:white;
+    font-size:18px;
+
+}
+
+/* ===========================
+     BACKGROUND
+=========================== */
+
+.background{
+
+    position:fixed;
+    width:100%;
+    height:100vh;
+    top:0;
+    left:0;
+
+    background:
+    linear-gradient(to bottom,
+    #020111,
+    #081229,
+    #10264b,
+    #1e4d7b);
+
+    overflow:hidden;
+
+}
+
+/* ===========================
+      DARK OVERLAY
+=========================== */
+
+.overlay{
+
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.30);
+
+}
+
+/* ===========================
+         HERO
+=========================== */
+
+.hero{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    position:relative;
+
+    z-index:10;
+
+}
+
+/* ===========================
+      SMALL TITLE
+=========================== */
+
+.small-title{
+
+    color:white;
+
+    font-size:18px;
+
+    letter-spacing:5px;
+
+    text-transform:uppercase;
+
+    opacity:.8;
+
+}
+
+/* ===========================
+      MAIN TITLE
+=========================== */
+
+.main-title{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:110px;
+
+    margin:20px;
+
+    color:white;
+
+    text-shadow:
+
+    0 0 15px #7dd3fc,
+
+    0 0 40px #38bdf8,
+
+    0 0 70px #0ea5e9;
+
+}
+
+/* Heart */
+
+.main-title span{
+
+    animation:pulse 2s infinite;
+
+}
+
+/* ===========================
+      SUBTITLE
+=========================== */
+
+.subtitle{
+
+    max-width:700px;
+
+    color:#f1f5f9;
+
+    font-size:20px;
+
+    line-height:35px;
+
+    opacity:.9;
+
+}
+
+/* ===========================
+     BUTTON
+=========================== */
+
+#beginBtn{
+
+margin-top:60px;
+
+padding:18px 50px;
+
+border:none;
+
+border-radius:50px;
+
+background:
+
+linear-gradient(45deg,
+
+#8ec5fc,
+
+#e0c3fc);
+
+color:#111827;
+
+font-size:18px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.4s;
+
+box-shadow:
+
+0 0 20px #93c5fd;
+
+}
+
+#beginBtn:hover{
+
+transform:translateY(-8px);
+
+box-shadow:
+
+0 0 50px #bae6fd;
+
+}
+
+/* ===========================
+     MUSIC BUTTON
+=========================== */
+
+#musicBtn{
+
+position:fixed;
+
+top:25px;
+
+right:25px;
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+border:none;
+
+font-size:28px;
+
+cursor:pointer;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(20px);
+
+color:white;
+
+z-index:1000;
+
+transition:.3s;
+
+}
+
+#musicBtn:hover{
+
+transform:scale(1.15);
+
+}
+
+/* ===========================
+   FLOATING HEARTS
+=========================== */
+
+.floating-hearts{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+overflow:hidden;
+
+pointer-events:none;
+
+}
+
+.floating-hearts span{
+
+position:absolute;
+
+bottom:-100px;
+
+font-size:25px;
+
+opacity:.6;
+
+animation:float 15s linear infinite;
+
+}
+
+.floating-hearts span:nth-child(1){left:8%;}
+.floating-hearts span:nth-child(2){left:20%;}
+.floating-hearts span:nth-child(3){left:35%;}
+.floating-hearts span:nth-child(4){left:55%;}
+.floating-hearts span:nth-child(5){left:70%;}
+.floating-hearts span:nth-child(6){left:85%;}
+.floating-hearts span:nth-child(7){left:95%;}
+
+/* ===========================
+      MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.main-title{
+
+font-size:70px;
+
+}
+
+.subtitle{
+
+width:90%;
+
+font-size:17px;
+
+line-height:30px;
+
+}
+
+.small-title{
+
+font-size:14px;
+
+letter-spacing:3px;
+
+}
+
+#beginBtn{
+
+padding:15px 35px;
+
+}
+
+  }
